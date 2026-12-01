@@ -1,4 +1,4 @@
-name: Build, Publish and Deploy Task App
+name: Build, Publish and Deploy Daily Habit Tracker
 
 on:
   push:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 env:
-  IMAGE_PREFIX: ghcr.io/${{ github.repository_owner }}/task-manager-devops
+  IMAGE_PREFIX: ghcr.io/${{ github.repository_owner }}/daily-habit-tracker
 
 jobs:
   build-and-push:
